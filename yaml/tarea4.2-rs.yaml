@@ -1,0 +1,17 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: rs-testweb
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: testweb
+  template:
+    metadata:
+      labels:
+        app: testweb
+    spec:
+      containers:
+        - name: contenedor-apache
+          image: iesgn/test_web:latest

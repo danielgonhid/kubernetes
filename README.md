@@ -26,9 +26,13 @@ kubernetes/
 │   └── 5-Deployement.md
 ├── img/                  # Capturas, una carpeta por cada tema
 │   ├── 2-Instalacion/
-│   └── 3-PODS/
+│   ├── 3-PODS/
+│   └── 4-ReplicaSets/
 └── yaml/                 # Ficheros de manifiesto usados en las prácticas
-    └── pod.yaml
+    ├── pod.yaml
+    ├── tarea3.2-pod.yaml
+    ├── nginx-rs.yaml
+    └── tarea4.2-rs.yaml
 ```
 
 ## Cómo usar este repositorio
