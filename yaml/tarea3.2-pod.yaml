@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-testweb
+  labels:
+    app: testweb
+    autor: daniel
+spec:
+  containers:
+    - name: contenedor-apache
+      image: iesgn/test_web:latest
