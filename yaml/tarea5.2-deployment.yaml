@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: deploy-testweb
+  labels:
+    app: testweb
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: testweb
+  template:
+    metadata:
+      labels:
+        app: testweb
+    spec:
+      containers:
+        - name: contenedor-testweb
+          image: iesgn/test_web:latest
+          ports:
+            - name: http
+              containerPort: 80
